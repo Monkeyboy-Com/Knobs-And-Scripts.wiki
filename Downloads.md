@@ -18,8 +18,8 @@ risk. If you break it you own both parts.
 # Downloads
 The current version of KAS is: **1.0.0.**
 
- * Latest build, software only: [kas](../blob/master/deploy/kas?raw=true)
- * Latest build, in Zip archive: [kas.zip](../blob/master/deploy/kas.zip?raw=true)
+ * Latest build, software only: [kas](../blob/main/deploy/kas?raw=true)
+ * Latest build, in Zip archive: [kas.zip](../blob/main/deploy/kas.zip?raw=true)
 
 KAS is written in Python 3.8.5. The executable is compiled with all the
 necessary libraries. It has been tested on Linux Mint 20 and CentOS.
