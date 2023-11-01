@@ -19,7 +19,7 @@ with the metadata needed.
 
 For example, archve directory kas-archive with a repo named JackHome:
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Archive directory example](https://github.com/Corionis/Knobs-And-Scripts/blob/main/artifacts/images/tree.png)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Archive directory example](https://github.com/Monkeyboy-Com/Knobs-And-Scripts/blob/main/artifacts/images/tree.png)
 
 Note the README.md file is *not* copied to the system during the distribute command.
 
